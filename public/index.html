@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guerra de Território</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Guerra de Território</h1>
+
+    <div id="hud">
+        <span id="azul">Azul: 0</span>
+        <span id="tempo">Tempo: 60</span>
+        <span id="especial">Poder: PRONTO</span>
+        <span id="vermelho">Vermelho: 0</span>
+    </div>
+
+    <canvas id="game" width="800" height="600"></canvas>
+
+        <div id="morte" style="display:none;">
+    💀 Você morreu!<br>
+    <span id="contadorMorte"></span>
+</div>
+
+
+    <div id="overlay" style="display:none;">
+        <div id="resultadoBox">
+
+            <h2 id="tituloResultado"></h2>
+
+            <p id="pontuacaoAzul"></p>
+
+            <p id="pontuacaoVermelho"></p>
+
+            <button id="btnReiniciar">
+                Jogar Novamente
+            </button>
+
+        </div>
+    </div>
+
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="game.js"></script>
+
+</body>
+</html>
